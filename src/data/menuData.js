@@ -20,7 +20,7 @@ export const menuCategories = [
     title: { ar: 'القهوة', en: 'Coffee' },
     items: [
       { name: { ar: 'اسبريسو', en: 'Espresso' }, double: 45, single: 35, image: 'https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=500&auto=format&fit=crop&q=60' },
-      { name: { ar: 'اسبريسو ميكاتو', en: 'Espresso Macchiato' }, double: 70, single: 45, image: 'https://images.unsplash.com/photo-1485808191679-edf8ad13cb6a?w=500&auto=format&fit=crop&q=60' },
+      { name: { ar: 'اسبريسو ميكاتو', en: 'Espresso Macchiato' }, double: 70, single: 45, image: 'https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=500&auto=format&fit=crop&q=60' },
       { name: { ar: 'كراميل ميكاتو', en: 'Caramel Macchiato' }, price: 50, image: 'https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&auto=format&fit=crop&q=60' },
       { name: { ar: 'امريكان كوفي', en: 'American Coffee' }, price: 40, image: 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500&auto=format&fit=crop&q=60' },
       { name: { ar: 'موكا', en: 'Mocha' }, price: 70, image: 'https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=500&auto=format&fit=crop&q=60' },
