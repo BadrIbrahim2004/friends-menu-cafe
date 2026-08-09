@@ -1,10 +1,9 @@
-
-
 export default function Footer() {
   return (
     <div className="container mt-5 mb-3">
       <footer 
         className="text-center py-3 px-3 shadow-lg" 
+        dir="ltr"
         style={{ 
           backgroundColor: 'rgba(26, 82, 83, 0.95)', 
           border: '1.5px solid #edc967', 
